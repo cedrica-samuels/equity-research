@@ -7,3 +7,4 @@ matplotlib
 beautifulsoup4
 sec-edgar-downloader
 ipykernel
+lxml
